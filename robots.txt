@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://borobudur.biz.id/sitemap.xml
