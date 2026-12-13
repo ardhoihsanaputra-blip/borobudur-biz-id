@@ -41,7 +41,6 @@ footer a{color:#14532d}
 <body>
 <header class="hero">
 <h1>Borobudur Sunrise Tour from Yogyakarta</h1>
-<p style="font-size:1.35rem;font-weight:800;margin-bottom:8px">Start from IDR 500K per car</p>
 <p>Watch the sun rise over the world's largest Buddhist temple — then climb all the way to the top, among the bell-shaped stupas. Private car, English-speaking driver, priced per car, not per person.</p>
 <a class="btn" href="https://wa.me/6282227041521?text=Hi%2C%20I%20want%20to%20book%20the%20Borobudur%20Sunrise%20tour">Book on WhatsApp</a>
 <a class="btn alt" href="https://jointripjogja.my.id/#booking">See all tours</a>
@@ -168,5 +167,21 @@ Sunrise climb-up slots are limited and tickets must be secured in advance. Pleas
 Operated by <a href="https://jointripjogja.my.id">Join Trip Jogja</a> — private tours in Yogyakarta<br>
 WhatsApp <a href="https://wa.me/6282227041521">+62 822-2704-1521</a>
 </footer>
+
+<style>
+.promo{position:fixed;left:16px;right:16px;bottom:16px;max-width:420px;margin:0 auto;background:#14532d;color:#fff;border-radius:18px;padding:18px 44px 18px 20px;box-shadow:0 12px 32px rgba(0,0,0,.35);z-index:99;animation:popin .7s cubic-bezier(.2,1.4,.4,1) .8s both}
+.promo .big{font-size:1.5rem;font-weight:800;line-height:1.2}
+.promo .small{font-size:.92rem;opacity:.92;margin:4px 0 10px}
+.promo a{display:inline-block;background:#1faa55;color:#fff;text-decoration:none;font-weight:700;padding:10px 22px;border-radius:999px;animation:pulse 1.6s ease-in-out infinite}
+.promo .x{position:absolute;top:8px;right:12px;background:none;border:none;color:#fff;font-size:1.3rem;cursor:pointer;opacity:.85}
+@keyframes popin{from{transform:translateY(140%) scale(.9);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+</style>
+<div class="promo" id="promo">
+<button class="x" onclick="document.getElementById('promo').style.display='none'" aria-label="Close">&times;</button>
+<div class="big">Start from IDR 500K per car</div>
+<div class="small">Private Borobudur Sunrise tour — your group only, English-speaking driver.</div>
+<a href="https://wa.me/6282227041521?text=Hi%2C%20I%20want%20to%20book%20the%20Borobudur%20Sunrise%20tour">Book on WhatsApp</a>
+</div>
 </body>
 </html>
